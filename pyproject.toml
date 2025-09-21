@@ -1,0 +1,15 @@
+[project]
+name = "linux-filesystem-mcp"
+version = "0.1.0"
+description = "Secure MCP Filesystem Server and Client"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "requests",
+    "dotenv>=0.9.9",
+    "httpx>=0.28.1",
+]
